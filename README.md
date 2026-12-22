@@ -3,7 +3,7 @@
 <p align="center">
   <strong><a href="https://github.com/JackLegend99/nachterbe/releases/latest/download/Nachterbe-Starter.zip">↓ Windows-Starter herunterladen</a></strong>
   &nbsp; · &nbsp; <a href="https://github.com/JackLegend99/nachterbe/releases/latest">Neueste Version und Prüfsumme</a>
-  &nbsp; · &nbsp; <a href="https://github.com/JackLegend99/nachterbe/releases/tag/v0.1.11">Spieltest 0.1.11</a>
+  &nbsp; · &nbsp; <a href="https://github.com/JackLegend99/nachterbe/releases/tag/v0.1.14">Spieltest 0.1.14</a>
 </p>
 
 <p align="center">
@@ -14,6 +14,12 @@
   <strong>Fünf Minuten zum Einprägen. Zwölf Mal zurück in die Villa.</strong><br>
   Anomaliesuche solo oder im Koop für 2 bis 8 Personen · Windows 10 und 11 (64 Bit)
 </p>
+
+## Neu in 0.1.14 · Die Büstengalerie
+
+Bevor ihr die Villa erkundet, trefft ihr euch in einer dreidimensionalen Galerie. Je mehr Gäste dazukommen, desto weiter fährt die Kamera zurück. Über ein Namensschild oder das Zahnrad öffnet ihr **Team und Runde**.
+
+Im Salon unter **Bearbeiten → Kostüme** könnt ihr alle 17 neu gestalteten Kostüme anprobieren. Dreht eure Figur, wählt eine Akzentfarbe und klickt auf **Figur speichern**. Beide Körperformen haben angepasste Schnitte. Wer mag, kommt als Opernfrosch, Rabenwacht oder trauriger Kronleuchter.
 
 ## Was hat sich im Salon verändert?
 
@@ -49,7 +55,7 @@ Danach prüft ihr gemeinsam **zwölf Phasen**. Ihr habt beim Vergleichen so viel
 
 Bei **Einzelfund** sucht ihr eine Veränderung, bei **Mehrfachfund** zwei. Bei **Steigerung** werden die Unterschiede mit der Zeit unauffälliger. Nach zwölf gelösten Phasen gewinnt ihr gemeinsam.
 
-## Spieltest 0.1.11 · Du führst Regie
+## Als Game Master führst du Regie
 
 Der Host kann selbst **Game Master** sein, einen Gast auswählen oder die Rolle auslosen. Bleibt die Rolle aus, bestimmt das Spiel die Veränderungen.
 
@@ -70,23 +76,23 @@ Als Game Master bewegst du dich in einer privaten Kopie der Zimmer. Während sic
 
 **Übernehmen** ersetzt die Planung der ausgewählten Phase. Im selben Zimmer kannst du einen zweiten passenden Fund hinzufügen. Eine laufende Phase bleibt gesperrt. Die späteren Phasen kannst du weiter gestalten.
 
-Auch neu in [0.1.11](https://github.com/JackLegend99/nachterbe/releases/tag/v0.1.11) sind das animierte Zimmer im Startmenü und das goldene A als Spielsymbol. Die Anomaliesuche spielt in hellen Räumen ohne Taschenlampe, Gewitter und Regenrauschen.
+Die Anomaliesuche spielt in hellen Räumen ohne Taschenlampe, Gewitter und Regenrauschen.
 
 ## Installieren und losspielen
 
 1. Lade das **[Starter-ZIP für Windows](https://github.com/JackLegend99/nachterbe/releases/latest/download/Nachterbe-Starter.zip)** herunter. Entpacke alle drei Dateien zusammen in einen eigenen, beschreibbaren Ordner.
 2. Öffne **NACHTERBE.exe** und wähle **Spiel installieren**. Der Starter lädt und prüft das Spiel. Du brauchst keine weiteren Dateien von GitHub.
-3. Wähle **Spiel starten** und speichere deine Figur. Über **Alleine spielen** und **Übung starten** kannst du sofort loslegen.
+3. Wähle **Spiel starten** und speichere deine Figur. Über **Alleine spielen** kannst du sofort üben.
 
-**Schon installiert?** Alle in der Gruppe brauchen dieselbe Spielversion. Der Starter lädt das Update automatisch oder über **Update laden**. Für das neue Starter-Symbol schließt du Spiel und Starter und ersetzt die drei Starterdateien neben dem vorhandenen Ordner `Versionen`. Behalte diesen Ordner. Der Dateiname `NACHTERBE.exe` und die Updatequelle `JackLegend99/nachterbe` bleiben für bestehende Installationen erhalten.
+**Schon installiert?** Alle in der Gruppe brauchen **0.1.14**. Öffne **NACHTERBE.exe**. Sobald der Starter die neue Version anzeigt, wähle **Update laden**. Der vollständige Download umfasst rund **2,24 GB**. Von 0.1.11 kannst du direkt aktualisieren. Falls du die drei Starterdateien ersetzt, behalte den Ordner `Versionen`.
 
 ### Freunde einladen
 
-- **Host** · Wähle **Lobby erstellen → Internet-Lobby erstellen**. Kopiere den Einladungscode und teile ihn privat mit deiner Gruppe. Stelle Zimmerzahl, Suchart und bei Bedarf den Game Master ein.
+- **Host** · Wähle **Lobby erstellen → Privat · NE1-Einladung**. Kopiere den vollständigen Code über **Einladen** und teile ihn privat mit deiner Gruppe. Unter **Team und Runde** stellst du Zimmerzahl, Suchart und bei Bedarf den Game Master ein.
 - **Gäste** · Wählt **Lobby beitreten → Einfügen → Verbinden** und bestätigt **Ich bin bereit**. Der Host startet die Runde und bleibt bis zum Ende verbunden.
-- **Im selben Netzwerk** · Über **LAN-Lobby erstellen** spielt ihr mit der lokalen IPv4-Adresse und dem angezeigten Port. Nutzt dafür ein vertrautes Netzwerk.
+- **Im selben Netzwerk** · Erstellt eine LAN-Lobby und verbindet euch über die lokale IPv4-Adresse mit dem angezeigten Port. Nutzt dafür ein vertrautes Netzwerk.
 
-Haltet <kbd>T</kbd> zum Sprechen. <kbd>Enter</kbd> öffnet den Chat, <kbd>F1</kbd> das Regelbuch. In der Mehrspieler-Lobby könnt ihr außerdem **Der Dämon in der Villa** auswählen.
+**Ab dem Lobbybeitritt wird Sprache automatisch übertragen, auch beim Fensterwechsel.** Drückt <kbd>T</kbd> einmal zum Stummschalten und erneut zum Sprechen. Die Einstellung bleibt gespeichert. <kbd>Enter</kbd> öffnet den Chat, <kbd>F1</kbd> das Regelbuch.
 
 <details>
 <summary>System, Updates und Internetverbindung</summary>

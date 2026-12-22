@@ -1,31 +1,100 @@
-# NACHTERBE · Der Dämon in der Villa
+<h1 align="center">malieAno · Die Wiederkehr</h1>
 
-**[Launcher für Windows herunterladen](https://github.com/JackLegend99/nachterbe/releases/latest/download/Nachterbe-Starter.zip)** · [Aktuelle Version und Prüfsumme](https://github.com/JackLegend99/nachterbe/releases/latest)
+<p align="center">
+  <strong><a href="https://github.com/JackLegend99/nachterbe/releases/latest/download/Nachterbe-Starter.zip">↓ Windows-Starter herunterladen</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/JackLegend99/nachterbe/releases/latest">Neueste Version und Prüfsumme</a>
+  &nbsp; · &nbsp; <a href="https://github.com/JackLegend99/nachterbe/releases/tag/v0.1.11">Spieltest 0.1.11</a>
+</p>
 
-20 Minuten, drei verschwundene Erbstücke und ein Dämon in euren Reihen. Findet die Reisetruhe, den Folianten und die Spieldose. Bringt sie durch das Südportal zum Gepäckwagen, bevor der Dämon zu mächtig wird. Wenn euch jemand verdächtig vorkommt, ruft die Gruppe am Empfang zum Paniktisch.
+<p align="center">
+  <img src="bilder/malieAno.png" width="100%" alt="malieAno – im Startmenü zieht eine dunkle Gestalt an den schiefen Gemälden der Villa vorbei">
+</p>
 
-## So startet ihr
+<p align="center">
+  <strong>Fünf Minuten zum Einprägen. Zwölf Mal zurück in die Villa.</strong><br>
+  Anomaliesuche solo oder im Koop für 2 bis 8 Personen · Windows 10 und 11 (64 Bit)
+</p>
 
-1. Ladet **Nachterbe-Starter.zip** über den Link oben herunter. Entpackt das gesamte Archiv in einen eigenen Ordner, in dem ihr Dateien speichern könnt.
-2. Öffnet **NACHTERBE.exe** und wählt **Spiel installieren**. Der Launcher lädt und prüft alle Teile des Spiels. Ihr müsst keine weiteren Dateien von GitHub herunterladen.
-3. Wählt **Spiel starten** und speichert eure Figur. Im Einzeltraining könnt ihr mit **F6** die Rolle wechseln. Das Regelwerk öffnet ihr mit **F1**.
+## Was hat sich im Salon verändert?
 
-Beim Start sucht der Launcher automatisch nach neuen Spielversionen. Mit **Update laden** installiert ihr die neue Version. Nutzt ihr schon das Offline-Paket, tragt unter **Updates einrichten** einmalig `JackLegend99/nachterbe` ein.
+Links siehst du den Raum beim ersten Besuch, rechts bei deiner Rückkehr. Eine Sache ist anders. Findest du sie?
 
-## Gemeinsam spielen
+| Erster Besuch | Die Wiederkehr |
+| :---: | :---: |
+| ![Salon mit zwei Gemälden, einem Schreibtisch und einem gemusterten Sofa](bilder/salon-1.jpg) | ![Derselbe Blick in den Salon nach der Rückkehr](bilder/salon-2.jpg) |
 
-Für **3 bis 8 Personen** braucht ihr dieselbe Spielversion und eine direkte Verbindung zum Gastgeber, etwa im selben LAN oder in einem gemeinsamen privaten VPN. Verwendet nur eine vertraute Gruppe. Der Gastgeber muss über UDP-Port 7777 erreichbar sein und während der Partie im Spiel bleiben.
+<details>
+<summary><strong>Auflösung anzeigen</strong></summary>
 
-- **Gastgeber** wählen **Lobby erstellen** und teilen ihre erreichbare IPv4-Adresse samt Port privat mit der Gruppe.
-- **Mitspieler** wählen **Lobby beitreten**, geben die Adresse ein und bestätigen mit **Ich bin bereit**. Ab drei Personen kann der Gastgeber die Runde starten.
+Über dem Sofa hing ein Porträt. Jetzt steckt ein Blumenstillleben im Rahmen. Im Spiel zielst du auf das Gemälde und drückst <kbd>E</kbd>. Ein richtiger Fund stellt das Original wieder her.
 
-| Taste | Aktion |
+</details>
+
+**[Zwei weitere Bilderrätsel ausprobieren →](bilder/README.md)**
+
+## So spielt ihr „Die Wiederkehr“
+
+Ihr habt zusammen **fünf Minuten**, um euch ein bis fünf Zimmer einzuprägen. Teilt euch auf. Wer merkt sich die Bilder, wer die Möbel, wer die kleinen Dinge auf den Tischen? Die Villa hat 76 Zimmerthemen mit je drei Grundrissen.
+
+| Beim Erkunden | Bei der Rückkehr |
+| :---: | :---: |
+| ![Heller Raum mit zwei Holzbögen und einer goldenen Tür](bilder/einpraegen.jpg) | ![Die persönliche Suchhilfe markiert eine Stelle an der Wand und zeigt die Entfernung](bilder/suchhilfe.jpg) |
+| Die goldene Tür führt weiter, die blaue zurück. | Die Hilfe mit **H** siehst nur du. |
+
+Danach prüft ihr gemeinsam **zwölf Phasen**. Ihr habt beim Vergleichen so viel Zeit, wie ihr braucht. Jede Entscheidung gilt für die ganze Gruppe.
+
+- **Etwas stimmt nicht?** Zielt aus höchstens sechs Metern auf die Stelle und drückt <kbd>E</kbd>. Bei einem Tausch zählt jede der beiden Stellen als derselbe Fund.
+- **Alles wie zuvor?** Geht zur goldenen Tür und bestätigt mit <kbd>E</kbd>. Manche Zimmer kehren unverändert zurück.
+- **Ihr steckt fest?** <kbd>H</kbd> gibt einen Tipp. Noch einmal drücken zeigt Richtung und Entfernung. Beim dritten Mal verschwindet die Hilfe.
+
+Bei **Einzelfund** sucht ihr eine Veränderung, bei **Mehrfachfund** zwei. Bei **Steigerung** werden die Unterschiede mit der Zeit unauffälliger. Nach zwölf gelösten Phasen gewinnt ihr gemeinsam.
+
+## Spieltest 0.1.11 · Du führst Regie
+
+Der Host kann selbst **Game Master** sein, einen Gast auswählen oder die Rolle auslosen. Bleibt die Rolle aus, bestimmt das Spiel die Veränderungen.
+
+Als Game Master bewegst du dich in einer privaten Kopie der Zimmer. Während sich die anderen das Original einprägen, probierst du direkt im Raum aus, was ihnen später auffallen könnte. Nur du siehst die Vorschau.
+
+| Was machst du mit dem Gemälde? | Was passiert mit der Wand? |
+| :---: | :---: |
+| ![Der Game Master stellt das Gemälde Bühnenlicht in der Vorschau auf den Kopf](bilder/gemaelde.jpg) | ![Vorschau einer Wand, die sich in Stein verwandelt hat](bilder/wand.jpg) |
+
+| Taste | Als Game Master |
 | --- | --- |
-| M halten | Karte ansehen |
-| E | Fund aufnehmen, mittragen oder abliefern |
-| T halten | Sprechen |
-| Enter | Textchat öffnen |
-| H | Als Dämon die Gestalt wechseln |
-| F1 | Regeln nachlesen |
+| **WASD** und Maus · **Leertaste** / **Strg** | Durch den Raum bewegen, steigen und sinken |
+| **M** · Mausrad oder **Q** / **R** | Eine Phase direkt wählen oder durch offene Phasen wechseln |
+| **1** bis **5** · **E** an der Tür | Zimmer wechseln |
+| **E** oder Linksklick | Gemälde, Gegenstand, Wand oder Boden auswählen und eine Änderung ausprobieren |
+| Rechte Maustaste halten | Gespeicherte Änderungen im geplanten Zimmer ansehen |
+| **F** | Zwischen privater Ansicht und Team wechseln |
 
-**System** · Windows 10 oder 11 (64 Bit), DirectX-12-Grafikkarte und .NET Framework 4.8.1. Die Spielupdates sind signiert. Für die Windows-Programme liegt noch keine Herausgebersignatur vor. Lasst die Windows-Schutzfunktionen aktiviert.
+**Übernehmen** ersetzt die Planung der ausgewählten Phase. Im selben Zimmer kannst du einen zweiten passenden Fund hinzufügen. Eine laufende Phase bleibt gesperrt. Die späteren Phasen kannst du weiter gestalten.
+
+Auch neu in [0.1.11](https://github.com/JackLegend99/nachterbe/releases/tag/v0.1.11) sind das animierte Zimmer im Startmenü und das goldene A als Spielsymbol. Die Anomaliesuche spielt in hellen Räumen ohne Taschenlampe, Gewitter und Regenrauschen.
+
+## Installieren und losspielen
+
+1. Lade das **[Starter-ZIP für Windows](https://github.com/JackLegend99/nachterbe/releases/latest/download/Nachterbe-Starter.zip)** herunter. Entpacke alle drei Dateien zusammen in einen eigenen, beschreibbaren Ordner.
+2. Öffne **NACHTERBE.exe** und wähle **Spiel installieren**. Der Starter lädt und prüft das Spiel. Du brauchst keine weiteren Dateien von GitHub.
+3. Wähle **Spiel starten** und speichere deine Figur. Über **Alleine spielen** und **Übung starten** kannst du sofort loslegen.
+
+**Schon installiert?** Alle in der Gruppe brauchen dieselbe Spielversion. Der Starter lädt das Update automatisch oder über **Update laden**. Für das neue Starter-Symbol schließt du Spiel und Starter und ersetzt die drei Starterdateien neben dem vorhandenen Ordner `Versionen`. Behalte diesen Ordner. Der Dateiname `NACHTERBE.exe` und die Updatequelle `JackLegend99/nachterbe` bleiben für bestehende Installationen erhalten.
+
+### Freunde einladen
+
+- **Host** · Wähle **Lobby erstellen → Internet-Lobby erstellen**. Kopiere den Einladungscode und teile ihn privat mit deiner Gruppe. Stelle Zimmerzahl, Suchart und bei Bedarf den Game Master ein.
+- **Gäste** · Wählt **Lobby beitreten → Einfügen → Verbinden** und bestätigt **Ich bin bereit**. Der Host startet die Runde und bleibt bis zum Ende verbunden.
+- **Im selben Netzwerk** · Über **LAN-Lobby erstellen** spielt ihr mit der lokalen IPv4-Adresse und dem angezeigten Port. Nutzt dafür ein vertrautes Netzwerk.
+
+Haltet <kbd>T</kbd> zum Sprechen. <kbd>Enter</kbd> öffnet den Chat, <kbd>F1</kbd> das Regelbuch. In der Mehrspieler-Lobby könnt ihr außerdem **Der Dämon in der Villa** auswählen.
+
+<details>
+<summary>System, Updates und Internetverbindung</summary>
+
+- Windows 10 oder 11 (64 Bit), DirectX-12-Grafikkarte und .NET Framework 4.8.1 für den Starter.
+- Der Starter prüft die signierte Versionsliste und die SHA-256-Prüfsummen der Spieldateien. Die Windows-Programme haben noch keine Herausgebersignatur. Lasst die Windows-Schutzfunktionen aktiviert.
+- Wer den Einladungscode kennt, kann der offenen Lobby beitreten. Bei Internetpartien können Mitspieler und der Verbindungsdienst eure IP-Adresse sehen. Das Spiel bevorzugt direkte Verbindungen und kann die öffentlichen Test-Relays von n0 verwenden. Einzelspiel und LAN funktionieren ohne diesen Dienst.
+
+</details>
+
+[Alle Versionen](https://github.com/JackLegend99/nachterbe/releases) · [Fehler melden](https://github.com/JackLegend99/nachterbe/issues/new) · [Weitere Bilderrätsel](bilder/README.md)
